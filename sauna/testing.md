@@ -461,6 +461,6 @@ Total time: 1h 50min
 - Enumerating domain accounts unauthenticated by brute forcing usernames via kerberos authentication (using kerbrute)
 - AS-REP roasting, cracking AS-REP hash recovered due to user account with No Pre-auth enabled (using impacket GetNPUsers)
 - Enumerating Privilege Escalation paths with WinPEAS
-	- Winlogon credential check
+	- Plaintext credential under Winlogon credentials check 
 - DCSync, abusing replication rights -> All domain accounts NTLM
-- Post-exploitation persistance, getting Golden ticket using `krbtgt` account and passing it to connect via WinRM
+- Post-exploitation & persistance, getting Golden ticket using `krbtgt` account and passing it (PtT) to connect via WinRM
