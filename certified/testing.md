@@ -104,7 +104,7 @@ Explore > SEARCH > "`judith.mader`" > right click object > Add to Owned
 
 Administration > BloodHound Configuration > Analyze Now
 
-Explore > CYPHER > "Shortest paths from Owned objetcs"
+Explore > CYPHER > "Shortest paths from Owned objects"
 
 ![](screenshots/06.png)
 
@@ -153,7 +153,7 @@ Now can employ the group rights
 
 As `judith.mader` is now a member of `Management` group can abuse GenericWrite over `management_svc`
 
-Doing shadow credentials technique. Generating key pair, writing public key to account atribute (`msDS-KeyCredentialLink`) and using private key to authenticate using kerberos passwordless login (PKINIT) to recover the target account NTLM hash
+Doing shadow credentials technique. Generating key pair, writing public key to account attribute (`msDS-KeyCredentialLink`) and using private key to authenticate using kerberos passwordless login (PKINIT) to recover the target account NTLM hash
 
 ```
 certipy shadow auto -u judith.mader@certified.htb -p 'judith09' -account management_svc -dc-ip DC01
@@ -314,7 +314,7 @@ batcat 20261203034128_Certipy.txt
 
 ESC9: The template is configured to omit SID security extension. Lacking that strong identifier, the domain controller falls back from strong (SID-based) certificate mapping to weak UPN mapping. 
 
-As I have GenericAll permission as `management_svc` over the account with enrollment rights to a Client Auth template `ca_operator`, im able to write the account attributes. This 2 conditions can be abused by writing administrator UPN to the target account with enrollment rights (`ca_operator`) and request a certificate that points at administrator UPN, authenticating as it. After having the certificate, must revert targeted account UPN back to normal to avoid UPN duplication conflict, if not done, the legitimate administrator and targeted account (now with writen UPN) would have same UPN, causing errors. Then can authenticate with the certificate and return the administrator NTLM hash.
+As I have GenericAll permission as `management_svc` over the account with enrollment rights to a Client Auth template `ca_operator`, im able to write the account attributes. This 2 conditions can be abused by writing administrator UPN to the target account with enrollment rights (`ca_operator`) and request a certificate that points at administrator UPN, authenticating as it. After having the certificate, must revert targeted account UPN back to normal to avoid UPN duplication conflict, if not done, the legitimate administrator and targeted account (now with written UPN) would have same UPN, causing errors. Then can authenticate with the certificate and return the administrator NTLM hash.
 
 Writing administrator UPN to `ca_operator`
 
