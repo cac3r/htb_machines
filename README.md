@@ -9,6 +9,7 @@ Each machine folder has a raw working log, a clean report, and the attack chain 
 
 | Machine | OS | Difficulty | Type | User | Root | Dependence | Time | Date | 
 |---------|-----|-----------|------|----------|-------|------|-----|----|
+| [Certified](./certified) | Windows | Medium | Assumed Compromise | X | X | Solo | 2h 30min |2026-12-02
 | [Sauna](./sauna) | Windows | Easy | Unauthenticated | X | X | Solo | 1h 50min |2026-11-30
 | [Voleur](./voleur) | Windows | Medium | Assumed Compromise | X |   | Solo (+AI) | 4h 50min |2026-11-24
 | [Administrator](./administrator) | Windows | Medium | Assumed Compromise | X | X | Solo | 2h 50min |2026-11-18
