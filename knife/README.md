@@ -19,7 +19,7 @@
 Starting the test against the target system unauthenticated. After host reconnaissance enumerate the exposed website at port 80 and find is running PHP 8.1.0-dev which is backdoored, someone managed to introduce malicious code into the PHP source code repository as a hidden backdoor to achieve RCE.
 #### PHP 8.1.0-dev backdoor -> Shell as `james`
 The backdoor is abused sending commands via `User-Agentt` header. This enables RCE as `james`. Execute a base64 encoded Bash reverse shell to obtain a shell as `james`.
-#### `knife` sudo privilge abuse -> Shell as `root`
+#### `knife` sudo privilege abuse -> Shell as `root`
 Enumerating sudo privileges as `james` find permission to execute `/usr/bin/knife` as root without providing password. This is abused by employing `knife` function to execute Ruby code (present in GTFObins). Executing `/bin/bash` with sudo via Ruby `exec` function obtain a shell as `root`.
 
 ---
