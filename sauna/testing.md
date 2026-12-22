@@ -370,8 +370,6 @@ krbtgt
 4a8899428cad97676ff802229e466e2c
 ```
 
-(Additional) Domain allows DES encrypted kerberos keys for all accounts domain wide
-
 Connecting as Administrator passing the NT hash via WinRM
 
 ```
