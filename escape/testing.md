@@ -380,8 +380,6 @@ aes256 key:
 b3f74f6e968fb5d2cf17f36f417bc46259623626953ed30f8faf3cd00b91c8de
 ```
 
-(DES encrypted key present, minor finding)
-
 With `krbtgt` key can forge Golden Ticket
 
 Get domain SID
