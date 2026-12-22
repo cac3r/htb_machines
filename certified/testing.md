@@ -396,8 +396,6 @@ krbtgt
 aad3b435b51404eeaad3b435b51404ee:41c6e6d9e7fe3f175b42df14a3815969
 ```
 
-(DES encrypted keys present)
-
 Once having `krbtgt` controlled can request a golden ticket for administrator (DA) to enable future (simulated/hypothetical) persistence
 
 First, get domain SID
