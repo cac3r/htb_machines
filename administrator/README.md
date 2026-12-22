@@ -40,7 +40,7 @@ As `Ethan` have replication permission over the domain, enables to abuse the dir
 ### Lesson
 - Doing shadow credentials with `pywhisker` is better in general. `certipy` works via PKINIT, so without CA (ADCS) fails.
 Reporting:
-- Weak Kerberos encryption (DES) is a low severity finding that should be reported (especially when is a full domain policy affecting privileged accounts)
+- Weak Kerberos encryption (DES) is a low severity finding that should be reported (especially when is a full domain policy affecting privileged accounts) *(Edit 2026-12-22: secretsdump presenting DES encrypted keys is not an evidence for DES being enabled for an account or domain wide)*
 - When `krbtgt` account is compromised, the remediation should specify that the password must be rotated twice since KDC validates current and previous `krbtgt` password for Kerberos TGT signing.
 #### Password Safe database file
 
